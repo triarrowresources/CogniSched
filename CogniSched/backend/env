@@ -1,0 +1,15 @@
+# Copy this file to ".env" in this same folder and fill in what you use.
+# ".env" is listed in .gitignore, so your keys are never committed. Restart the backend after changing it.
+
+# ── Study assistant (free AI) ─────────────────────────────────────────────
+# Free key, no credit card: https://console.groq.com/keys  (sign in, "Create API Key", copy it here)
+GROQ_API_KEY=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
+
+# Optional alternatives (leave commented out to use Groq):
+# COGNISCHED_AI_PROVIDER=gemini      # then set GEMINI_API_KEY= (free key: https://aistudio.google.com/apikey)
+# COGNISCHED_AI_PROVIDER=ollama      # free and offline: install https://ollama.com, run "ollama pull llama3.2"
+# COGNISCHED_AI_MODEL=openai/gpt-oss-20b,openai/gpt-oss-120b   # models to try, in order
+
+# ── Other settings you can keep here instead of typing them each time ─────
+# TELEGRAM_BOT_TOKEN=
+# COGNISCHED_APP_URL=http://127.0.0.1:5173
