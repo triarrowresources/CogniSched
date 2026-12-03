@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+instance/
+dist/
+.env
+frontend/public/mediapipe/
+frontend/public/models/
+mobile/android/
+mobile/ios/
+
+# App signing keys: never commit or share these
+*.jks
+*.keystore
+*.p12
+keystore.properties
