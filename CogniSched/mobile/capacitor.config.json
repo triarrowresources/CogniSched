@@ -1,0 +1,16 @@
+{
+  "appId": "my.edu.msu.cognisched",
+  "appName": "CogniSched",
+  "webDir": "www",
+  "server": {
+    "url": "https://REPLACE-WITH-YOUR-DEPLOYED-COGNISCHED-SITE",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#264f3b"
+  },
+  "ios": {
+    "backgroundColor": "#264f3b",
+    "contentInset": "always"
+  }
+}

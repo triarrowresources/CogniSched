@@ -1,0 +1,21 @@
+{
+  "name": "cognisched-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android / iOS app shell for CogniSched (Capacitor). It opens your deployed HTTPS CogniSched site full-screen with camera permission.",
+  "scripts": {
+    "add:android": "cap add android && node scripts/add-camera-permission.mjs",
+    "add:ios": "cap add ios",
+    "sync": "cap sync",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
